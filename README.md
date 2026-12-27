@@ -43,5 +43,6 @@ Create a key at the [Infrai console](https://infrai.cc) — one wallet for AI, e
 
 ## Further reading
 
+- [API Error Tracking: Unhandled Exception and Rejection Capture Explained for Game Alerts](docs/api-error-tracking-unhandled-exception-and-reject-kgqsau.md)
 - [How to Compare a Budget Structured Logging Platform for SaaS Shipment Evidence](docs/how-to-compare-a-budget-structured-logging-platfo-e2tdda.md)
 - [Next.js Lightweight Backend Error Capture API With Denominators for Publisher Cohort Tests](docs/next-js-lightweight-backend-error-capture-api-wit-1g52n9.md)
